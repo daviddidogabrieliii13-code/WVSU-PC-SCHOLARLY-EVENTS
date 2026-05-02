@@ -1,0 +1,7 @@
+{
+  "name": "WVSU Pototan Campus — Scholarly Events",
+  "description": "Professional event registration and attendance tracking system for WVSU Pototan Campus featuring glassmorphism UI and QR technology.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
